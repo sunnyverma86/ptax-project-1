@@ -1,0 +1,77 @@
+spring:
+  #sql.init.mode: always
+  datasource:
+    url: jdbc:postgresql://10.79.11.3:5444/assam_tax_db?useSSL=false
+    driverClassName: org.postgresql.Driver
+    username: read_user
+    password: read_user
+    pool-size: 30
+
+
+
+#JPA Settings
+  jpa:
+    hibernate:
+      ddl-auto: none
+      show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        default_schema: public
+    defer-datasource-initialization: true
+
+
+#spring:
+#  #sql.init.mode: always
+#  datasource:
+#    url: jdbc:postgresql://10.79.11.3:5444/assam_tax_db?useSSL=false
+#    driverClassName: org.postgresql.Driver
+#    username: read_user
+#    password: read_user
+#    pool-size: 30
+#
+#
+#
+##JPA Settings
+#  jpa:
+#    hibernate:
+#      ddl-auto: none
+#      show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#        default_schema: public
+#    defer-datasource-initialization: true
+
+
+#redis
+#  redis:
+#   host: localhost
+#   port: 6379
+#   database: 0
+
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/TestingReturn?useSSL=false
+#    driver-class-name: org.postgresql.Driver
+#    username: postgres
+#    password: postgres
+#  hikari:
+#    maximum-pool-size: 50          # Max simultaneous connections
+#    minimum-idle: 10               # Minimum idle connections
+#    connection-timeout: 60000      # Wait 60 sec for a connection
+#    idle-timeout: 300000           # 5 min idle timeout
+#    max-lifetime: 1800000          # 30 min max lifetime
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#      show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#        default_schema: public
+#    defer-datasource-initialization: true
+##asm,recon,public,common,eway_bill_not,eway_bill
+#
+
